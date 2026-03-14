@@ -1,0 +1,455 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05B73B4441AFDE36063E6D5E /* GlassSplitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBDD4F452E578879078C3C6 /* GlassSplitApp.swift */; };
+		12750FC6110794129F5B8766 /* SplitterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51277AF40E236F0BDC2A5E3C /* SplitterViewModel.swift */; };
+		2171C8B7C9FBDA505C958E8E /* SplitModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA25A0102CB927D781FC8959 /* SplitModels.swift */; };
+		8D37617639DFB5AA7A5161DF /* FileFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B9FCB6471B7F61BC5602EF /* FileFormatting.swift */; };
+		9FB4EC40EF3EBE265DB492B9 /* PanelPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E6C21A50FE357637BA796DB /* PanelPicker.swift */; };
+		AB9381A01B19C89A772BF8A6 /* FileChunker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD252AAA262614FC4E3EA9A /* FileChunker.swift */; };
+		E24C6F9400EB02587296E699 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4DBBC6D933A547E03B43CF /* ContentView.swift */; };
+		F7881CFBC65695D4C629B875 /* FileChunkerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 541E69242DC7F97F9668B956 /* FileChunkerTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FEA617A91AB6B329326C6A94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AB9FFE0766B49C77CC553A53 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2FD06E8AD47B133E3FC7E756;
+			remoteInfo = GlassSplit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2DBDD4F452E578879078C3C6 /* GlassSplitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSplitApp.swift; sourceTree = "<group>"; };
+		430973E00724C24F1F6C6C35 /* GlassSplitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GlassSplitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E6C21A50FE357637BA796DB /* PanelPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelPicker.swift; sourceTree = "<group>"; };
+		51277AF40E236F0BDC2A5E3C /* SplitterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitterViewModel.swift; sourceTree = "<group>"; };
+		541E69242DC7F97F9668B956 /* FileChunkerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChunkerTests.swift; sourceTree = "<group>"; };
+		78B9FCB6471B7F61BC5602EF /* FileFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileFormatting.swift; sourceTree = "<group>"; };
+		9CD252AAA262614FC4E3EA9A /* FileChunker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChunker.swift; sourceTree = "<group>"; };
+		C0EF55FEAC63A730A44B2180 /* GlassSplit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GlassSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF4DBBC6D933A547E03B43CF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DA25A0102CB927D781FC8959 /* SplitModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2D30F8E2AB3060C0B9F8890A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9CD252AAA262614FC4E3EA9A /* FileChunker.swift */,
+				4E6C21A50FE357637BA796DB /* PanelPicker.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3F063F431A92BAAA50D31721 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C0EF55FEAC63A730A44B2180 /* GlassSplit.app */,
+				430973E00724C24F1F6C6C35 /* GlassSplitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		40C72E67C430091CE7A99609 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DA25A0102CB927D781FC8959 /* SplitModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7361E18C569E1C904CF80332 = {
+			isa = PBXGroup;
+			children = (
+				D9C8D755B187E767492F9C7C /* GlassSplit */,
+				820F00ACC3AAB7F356B19727 /* GlassSplitTests */,
+				3F063F431A92BAAA50D31721 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		820F00ACC3AAB7F356B19727 /* GlassSplitTests */ = {
+			isa = PBXGroup;
+			children = (
+				541E69242DC7F97F9668B956 /* FileChunkerTests.swift */,
+			);
+			path = GlassSplitTests;
+			sourceTree = "<group>";
+		};
+		8E6F36963D539AE035E2B967 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				78B9FCB6471B7F61BC5602EF /* FileFormatting.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		906F6C1E3B1DDF2F6EE788CD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2DBDD4F452E578879078C3C6 /* GlassSplitApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D41809DE0D317C917CE74CA3 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CF4DBBC6D933A547E03B43CF /* ContentView.swift */,
+				51277AF40E236F0BDC2A5E3C /* SplitterViewModel.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D9C8D755B187E767492F9C7C /* GlassSplit */ = {
+			isa = PBXGroup;
+			children = (
+				906F6C1E3B1DDF2F6EE788CD /* App */,
+				D41809DE0D317C917CE74CA3 /* Features */,
+				40C72E67C430091CE7A99609 /* Models */,
+				2D30F8E2AB3060C0B9F8890A /* Services */,
+				8E6F36963D539AE035E2B967 /* Utilities */,
+			);
+			path = GlassSplit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		09807E808C54CA6C94652D9A /* GlassSplitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 963F8FF73AEA99D87352403E /* Build configuration list for PBXNativeTarget "GlassSplitTests" */;
+			buildPhases = (
+				0B6734EA4692234BF52A1C4A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5774A1099280F97F08BA9B1 /* PBXTargetDependency */,
+			);
+			name = GlassSplitTests;
+			packageProductDependencies = (
+			);
+			productName = GlassSplitTests;
+			productReference = 430973E00724C24F1F6C6C35 /* GlassSplitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2FD06E8AD47B133E3FC7E756 /* GlassSplit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9228E02F5ADD47EF5E9CB9D5 /* Build configuration list for PBXNativeTarget "GlassSplit" */;
+			buildPhases = (
+				144CF42242C7A9883ED2A648 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GlassSplit;
+			packageProductDependencies = (
+			);
+			productName = GlassSplit;
+			productReference = C0EF55FEAC63A730A44B2180 /* GlassSplit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB9FFE0766B49C77CC553A53 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 529D8DD14ADB142ED34DCA27 /* Build configuration list for PBXProject "GlassSplit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7361E18C569E1C904CF80332;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3F063F431A92BAAA50D31721 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2FD06E8AD47B133E3FC7E756 /* GlassSplit */,
+				09807E808C54CA6C94652D9A /* GlassSplitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0B6734EA4692234BF52A1C4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7881CFBC65695D4C629B875 /* FileChunkerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CF42242C7A9883ED2A648 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E24C6F9400EB02587296E699 /* ContentView.swift in Sources */,
+				AB9381A01B19C89A772BF8A6 /* FileChunker.swift in Sources */,
+				8D37617639DFB5AA7A5161DF /* FileFormatting.swift in Sources */,
+				05B73B4441AFDE36063E6D5E /* GlassSplitApp.swift in Sources */,
+				9FB4EC40EF3EBE265DB492B9 /* PanelPicker.swift in Sources */,
+				2171C8B7C9FBDA505C958E8E /* SplitModels.swift in Sources */,
+				12750FC6110794129F5B8766 /* SplitterViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E5774A1099280F97F08BA9B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2FD06E8AD47B133E3FC7E756 /* GlassSplit */;
+			targetProxy = FEA617A91AB6B329326C6A94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		11CC61932F5844D8412AA68E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GlassSplit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = GlassSplit;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+		1D06F51D97E0A8ED976A61A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiken.GlassSplit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		1E703E80A2079AD910AF12F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiken.GlassSplitTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GlassSplit.app/Contents/MacOS/GlassSplit";
+			};
+			name = Release;
+		};
+		A69003B5A73E4E15349DCA42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiken.GlassSplitTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GlassSplit.app/Contents/MacOS/GlassSplit";
+			};
+			name = Debug;
+		};
+		DA1BA1590631A696FF829E99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEFINES_MODULE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GlassSplit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = GlassSplit;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		F862F5C99C39E972BCA1D1FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiken.GlassSplit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		529D8DD14ADB142ED34DCA27 /* Build configuration list for PBXProject "GlassSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F862F5C99C39E972BCA1D1FB /* Debug */,
+				1D06F51D97E0A8ED976A61A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9228E02F5ADD47EF5E9CB9D5 /* Build configuration list for PBXNativeTarget "GlassSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA1BA1590631A696FF829E99 /* Debug */,
+				11CC61932F5844D8412AA68E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		963F8FF73AEA99D87352403E /* Build configuration list for PBXNativeTarget "GlassSplitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A69003B5A73E4E15349DCA42 /* Debug */,
+				1E703E80A2079AD910AF12F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AB9FFE0766B49C77CC553A53 /* Project object */;
+}
