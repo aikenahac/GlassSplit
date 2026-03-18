@@ -10,6 +10,7 @@
 		05B73B4441AFDE36063E6D5E /* GlassSplitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBDD4F452E578879078C3C6 /* GlassSplitApp.swift */; };
 		12750FC6110794129F5B8766 /* SplitterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51277AF40E236F0BDC2A5E3C /* SplitterViewModel.swift */; };
 		2171C8B7C9FBDA505C958E8E /* SplitModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA25A0102CB927D781FC8959 /* SplitModels.swift */; };
+		38F14702A6C64F8C8E18EE35 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5E7A44E66DD24833A276752E /* Assets.xcassets */; };
 		8D37617639DFB5AA7A5161DF /* FileFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B9FCB6471B7F61BC5602EF /* FileFormatting.swift */; };
 		9FB4EC40EF3EBE265DB492B9 /* PanelPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E6C21A50FE357637BA796DB /* PanelPicker.swift */; };
 		AB9381A01B19C89A772BF8A6 /* FileChunker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD252AAA262614FC4E3EA9A /* FileChunker.swift */; };
@@ -33,6 +34,7 @@
 		4E6C21A50FE357637BA796DB /* PanelPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelPicker.swift; sourceTree = "<group>"; };
 		51277AF40E236F0BDC2A5E3C /* SplitterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitterViewModel.swift; sourceTree = "<group>"; };
 		541E69242DC7F97F9668B956 /* FileChunkerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChunkerTests.swift; sourceTree = "<group>"; };
+		5E7A44E66DD24833A276752E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		78B9FCB6471B7F61BC5602EF /* FileFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileFormatting.swift; sourceTree = "<group>"; };
 		9CD252AAA262614FC4E3EA9A /* FileChunker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChunker.swift; sourceTree = "<group>"; };
 		C0EF55FEAC63A730A44B2180 /* GlassSplit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GlassSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -113,6 +115,7 @@
 			isa = PBXGroup;
 			children = (
 				906F6C1E3B1DDF2F6EE788CD /* App */,
+				5E7A44E66DD24833A276752E /* Assets.xcassets */,
 				D41809DE0D317C917CE74CA3 /* Features */,
 				40C72E67C430091CE7A99609 /* Models */,
 				2D30F8E2AB3060C0B9F8890A /* Services */,
@@ -146,6 +149,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9228E02F5ADD47EF5E9CB9D5 /* Build configuration list for PBXNativeTarget "GlassSplit" */;
 			buildPhases = (
+				C42A31B162594B2FBB464C46 /* Resources */,
 				144CF42242C7A9883ED2A648 /* Sources */,
 			);
 			buildRules = (
@@ -167,8 +171,6 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
-				TargetAttributes = {
-				};
 			};
 			buildConfigurationList = 529D8DD14ADB142ED34DCA27 /* Build configuration list for PBXProject "GlassSplit" */;
 			developmentRegion = en;
@@ -189,6 +191,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C42A31B162594B2FBB464C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38F14702A6C64F8C8E18EE35 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		0B6734EA4692234BF52A1C4A /* Sources */ = {
@@ -228,15 +241,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = 7LG2A4237Y;
 				INFOPLIST_KEY_CFBundleDisplayName = GlassSplit;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				PRODUCT_BUNDLE_IDENTIFIER = si.aiken.GlassSplit;
 				PRODUCT_NAME = GlassSplit;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 			};
@@ -338,15 +356,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = 7LG2A4237Y;
 				INFOPLIST_KEY_CFBundleDisplayName = GlassSplit;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				PRODUCT_BUNDLE_IDENTIFIER = si.aiken.GlassSplit;
 				PRODUCT_NAME = GlassSplit;
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 			};

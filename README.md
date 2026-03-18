@@ -2,7 +2,7 @@
 
 `GlassSplit` is a native macOS SwiftUI app for splitting large audio and video files into smaller standalone, playable clips.
 
-Instead of cutting raw bytes, GlassSplit exports real media segments that open in normal players like QuickTime, VLC, or IINA. You choose a source file, a target maximum size per part, and an output format, and the app writes numbered clips plus a manifest file to disk.
+You choose a source file, a target maximum size per part, and an output format, and the app writes numbered clips plus a manifest file to disk.
 
 ## Why it exists
 
@@ -13,6 +13,7 @@ GlassSplit is useful when you need to break media into smaller pieces for:
 - transcription workflows
 - archiving or review
 - sending only part of a long recording
+- splitting longer recordings for AI voice training on cloud platforms
 
 ## Features
 
@@ -168,6 +169,38 @@ xcodebuild test \
 
 Note: depending on your local environment, macOS UI and media-export tests may be limited by sandboxing or runner permissions.
 
+## Build a distributable DMG
+
+This repo includes a polished DMG builder with a custom background and Finder layout:
+
+```bash
+scripts/build_dmg.sh
+```
+
+By default it expects a signed app archive at:
+
+```text
+build/GlassSplit.xcarchive/Products/Applications/GlassSplit.app
+```
+
+Useful options:
+
+```bash
+APP_PATH="/path/to/GlassSplit.app" \
+VERSION="1.0" \
+SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" \
+NOTARY_PROFILE="glasssplit-notary" \
+scripts/build_dmg.sh
+```
+
+What it does:
+
+- generates a custom DMG background
+- creates a drag-to-install Finder layout
+- builds a compressed DMG in `build/`
+- optionally signs the DMG
+- optionally notarizes and staples the DMG
+
 ## Project structure
 
 | Path | Purpose |
@@ -180,6 +213,8 @@ Note: depending on your local environment, macOS UI and media-export tests may b
 | `GlassSplit/Models/SplitModels.swift` | Models, format definitions, and errors |
 | `GlassSplit/Utilities/FileFormatting.swift` | File-size formatting helpers |
 | `GlassSplitTests/FileChunkerTests.swift` | Unit tests for splitting behavior |
+| `scripts/build_dmg.sh` | DMG packaging, layout, signing, and notarization helper |
+| `scripts/render_dmg_background.swift` | Generates the custom DMG background artwork |
 | `project.yml` | XcodeGen project definition |
 
 ## Troubleshooting

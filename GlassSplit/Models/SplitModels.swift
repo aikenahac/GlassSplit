@@ -41,11 +41,22 @@ enum SourceMediaKind: String {
     var availableOutputFormats: [SplitOutputFormat] {
         switch self {
         case .audio:
-            return [.automatic, .m4a, .mp3, .wav, .aiff, .caf]
+            return [.mp3, .m4a, .wav, .aiff, .caf]
         case .video:
-            return [.automatic, .mp4, .mov, .m4v]
+            return [.mp4, .mov, .m4v]
         case .unknown:
-            return [.automatic]
+            return []
+        }
+    }
+
+    var defaultOutputFormat: SplitOutputFormat? {
+        switch self {
+        case .audio:
+            return .mp3
+        case .video:
+            return .mp4
+        case .unknown:
+            return nil
         }
     }
 

@@ -49,19 +49,8 @@ final class SplitterViewModel: ObservableObject {
             return "Choose a file to unlock format choices."
         }
 
-        switch selectedOutputFormat {
-        case .automatic:
-            switch sourceMediaKind {
-            case .audio:
-                return "Automatic picks the best playable audio format."
-            case .video:
-                return "Automatic picks the best playable video format."
-            case .unknown:
-                return "Automatic picks the best playable format."
-            }
-        default:
-            return "\(selectedOutputFormat.label) will be used for every exported clip."
-        }
+        let outputFormat = displayedOutputFormat
+        return "\(outputFormat.label) will be used for every exported clip."
     }
 
     var partSizeInBytes: Int64 {
@@ -85,11 +74,8 @@ final class SplitterViewModel: ObservableObject {
             return "Pick a source file and GlassSplit will calculate the export plan."
         }
 
-        if selectedOutputFormat == .automatic {
-            return "About \(estimatedPartCount) clip\(estimatedPartCount == 1 ? "" : "s") near \(partSizeText) each."
-        }
-
-        return "About \(estimatedPartCount) \(selectedOutputFormat.label) clip\(estimatedPartCount == 1 ? "" : "s") near \(partSizeText) each."
+        let outputFormat = displayedOutputFormat
+        return "About \(estimatedPartCount) \(outputFormat.label) clip\(estimatedPartCount == 1 ? "" : "s") near \(partSizeText) each."
     }
 
     func chooseFile() {
@@ -185,13 +171,25 @@ final class SplitterViewModel: ObservableObject {
         selectedFileSize = try? url.fileSize()
         sourceMediaKind = SourceMediaKind.infer(from: url)
 
-        if !selectedOutputFormat.isCompatible(with: sourceMediaKind) {
+        if let defaultOutputFormat = sourceMediaKind.defaultOutputFormat {
+            if selectedOutputFormat == .automatic || !selectedOutputFormat.isCompatible(with: sourceMediaKind) {
+                selectedOutputFormat = defaultOutputFormat
+            }
+        } else {
             selectedOutputFormat = .automatic
         }
 
         statusMessage = "Ready to split \(url.lastPathComponent)."
         errorMessage = nil
         lastResult = nil
+    }
+
+    private var displayedOutputFormat: SplitOutputFormat {
+        if selectedOutputFormat == .automatic {
+            return sourceMediaKind.defaultOutputFormat ?? selectedOutputFormat
+        }
+
+        return selectedOutputFormat
     }
 
     private func finishSplit(with result: SplitResult) {
